@@ -1,0 +1,6 @@
+@SmartDoc_HostAddress = http://localhost:5150
+
+GET {{SmartDoc_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
